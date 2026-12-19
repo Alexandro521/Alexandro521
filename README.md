@@ -1,5 +1,6 @@
+[![Streak](https://devglobe.app/api/badge/Alexandro521/streak.svg?theme=dark)](https://devglobe.app/developers/Alexandro521)
+[![Coding time (all-time)](https://devglobe.app/api/badge/Alexandro521/coding-time-all.svg?theme=dark)](https://devglobe.app/developers/Alexandro521)
 ![](https://komarev.com/ghpvc/?username=Alexandro521&color=006bed)
-
 <h3>When I code, I rely on</h3>
 <p>
   <img alt="C" src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=C%2B%2B&logoColor=white" />
@@ -20,6 +21,7 @@
   <tr>
     <td>
       <img
+        width="100%"
         align="left"
         src="https://github-readme-stats.vercel.app/api?username=Alexandro521&theme=dark&hide_border=true&include_all_commits=true"
         alt="Github Stats"
@@ -27,21 +29,28 @@
     </td>
     <td>
       <img
-        align="left"
+        width="100%"
         src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alexandro521&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact"
         alt="Github Stats"
       />
     </td>
+  </tr>
+  <tr>
     <td>
-      <br />
       <img
         align="left"
         src="https://github-readme-streak-stats.herokuapp.com/?user=Alexandro521&theme=dark&hide_border=true"
         alt="Github Stats"
       />
     </td>
+    <td>
+      
+[![Languages (last 7 days)](https://devglobe.app/api/card/Alexandro521/langs-7d.svg?theme=dark)](https://devglobe.app/developers/Alexandro521)
+    </td>
   </tr>
 </table>
+
+
 
 --- 
 ## Contact
